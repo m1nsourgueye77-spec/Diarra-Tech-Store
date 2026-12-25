@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Diarra Tech Store | Informatique et technologie</title>
+<meta name="description" content="Ordinateurs, matériels informatiques et accessoires. Commandez par WhatsApp.">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<p class="demo">Version de démonstration : produits et prix fictifs.</p>
+<header class="barre">
+  <a class="logo" href="#accueil">DIARRA <span>TECH STORE</span></a>
+  <button id="ouvrir-panier">🛒 <span id="nb">0</span></button>
+</header>
+<nav><a href="#promos">Promotions</a><a href="#catalogue">Catalogue</a><a href="#avis">Avis</a><a href="#contact">Contact</a></nav>
+
+<main>
+  <section id="accueil" class="hero">
+    <h1>Votre univers informatique, accessible en quelques clics</h1>
+    <p>Ordinateurs, matériels et accessoires technologiques.</p>
+    <a class="btn" href="#catalogue">Voir le catalogue</a>
+  </section>
+
+  <section id="promos"><h2>Promotions</h2><div class="grille" id="liste-promos"></div></section>
+
+  <section id="catalogue">
+    <h2>Catalogue</h2>
+    <div class="outils">
+      <input type="search" id="recherche" placeholder="Rechercher un produit" aria-label="Rechercher">
+      <select id="categorie" aria-label="Catégorie"></select>
+      <select id="tri" aria-label="Trier">
+        <option value="">Tri par défaut</option>
+        <option value="asc">Prix croissant</option>
+        <option value="desc">Prix décroissant</option>
+      </select>
+      <label><input type="checkbox" id="dispo"> En stock</label>
+    </div>
+    <div class="grille" id="liste"></div>
+  </section>
+
+  <section id="avis">
+    <h2>Avis clients</h2>
+    <div class="grille" id="liste-avis"></div>
+    <a class="btn" id="donner-avis" target="_blank" rel="noopener">Donner mon avis sur WhatsApp</a>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <a class="btn" href="https://wa.me/221771281992" target="_blank" rel="noopener">WhatsApp : +221 77 128 19 92</a>
+  </section>
+</main>
+<footer>Diarra Tech Store · Une réalisation Gi. Code Formation</footer>
+
+<dialog id="fiche"><button class="fermer" aria-label="Fermer">✕</button><div id="fiche-contenu"></div></dialog>
+
+<dialog id="panier">
+  <button class="fermer" aria-label="Fermer">✕</button>
+  <h2>Mon panier</h2>
+  <ul id="lignes"></ul>
+  <p class="total">Total : <strong id="total"></strong></p>
+  <form id="commande">
+    <input name="nom" placeholder="Nom complet" aria-label="Nom complet" autocomplete="name" required>
+    <input name="tel" type="tel" placeholder="Téléphone" aria-label="Téléphone" autocomplete="tel" required>
+    <input name="adresse" placeholder="Adresse de livraison" aria-label="Adresse de livraison" required>
+    <textarea name="note" placeholder="Remarque (facultatif)" aria-label="Remarque"></textarea>
+    <button class="btn" type="submit">Commander sur WhatsApp</button>
+    <small>WhatsApp s’ouvre avec votre commande : appuyez sur Envoyer pour la transmettre.</small>
+  </form>
+</dialog>
+
+<script src="assets/data.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>
